@@ -1,0 +1,15 @@
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\bin\Debug\net9.0\RepositorioPrueba.exe
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\bin\Debug\net9.0\RepositorioPrueba.deps.json
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\bin\Debug\net9.0\RepositorioPrueba.runtimeconfig.json
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\bin\Debug\net9.0\RepositorioPrueba.dll
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\bin\Debug\net9.0\RepositorioPrueba.pdb
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.AssemblyInfoInputs.cache
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.AssemblyInfo.cs
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.csproj.CoreCompileInputs.cache
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.sourcelink.json
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.dll
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\refint\RepositorioPrueba.dll
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.pdb
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\RepositorioPrueba.genruntimeconfig.cache
+C:\Users\M3500\iCloudDrive\Estudios\Universidad Europea\7. Fundamentos de Programacion\ejercicios\clase-presencial\repositorio-prueba\RepositorioPrueba\obj\Debug\net9.0\ref\RepositorioPrueba.dll
